@@ -19,6 +19,8 @@ The final path should look like this:
 C:\Users\<your-username>\.codex\skills\mvp-slides\SKILL.md
 ```
 
+This skill is explicit-only: Codex should use it when you mention `$mvp-slides`, not automatically for every PowerPoint or slide request.
+
 ## Use
 
 In Codex, ask:
@@ -76,4 +78,3 @@ Some optional commands need extra tools:
 - PDF export requires Node.js and Playwright.
 
 Bundled template/runtime assets include MIT-licensed source material from `html-ppt-skill` and `frontend-slides`; license notices are included under `assets/licenses/`.
-
